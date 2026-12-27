@@ -23,13 +23,21 @@ That's the default look. There are 12 themes to pick from, and you can change an
 | | |
 |---|---|
 | **Windows** | Windows 10 or 11, 64-bit, and a DAW that runs VST3 plugins |
-| **Mac** | In the works |
+| **Mac** | Apple Silicon or Intel, and a DAW that runs VST3 plugins (so not Logic or GarageBand). New: tried on just one Mac outside of automatic tests so far |
 
 ### Installing on Windows
 
 1. Close your DAW and run the setup file.
 2. Windows may say it protected your PC, because the installer isn't signed yet. Click **More info**, then **Run anyway**.
 3. Open your DAW and put Fringe **last on your master channel**. If it isn't in the list, let the DAW scan for plugins again.
+
+### Installing on a Mac
+
+1. Close your DAW, open the zip and double-click **Install Fringe.pkg**.
+2. macOS will block it, because it isn't signed with a paid Apple account yet. Close that message, go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. On macOS 12 or older it's **System Preferences > Security & Privacy**.
+3. Open your DAW and put Fringe **last on your master channel**. If it isn't in the list, let the DAW scan for plugins again.
+
+**Mac testers wanted:** if anything looks or acts odd, please [report it](../../issues/new/choose) with your Mac, macOS version and DAW.
 
 A one-page guide comes with it, and the first time you open Fringe it shows you around.
 
