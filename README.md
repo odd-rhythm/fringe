@@ -37,7 +37,7 @@ That's the default look. There are 12 themes to pick from, and you can change an
 2. macOS will block it, because it isn't signed with a paid Apple account yet. Close that message, go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. On macOS 12 or older it's **System Preferences > Security & Privacy**.
 3. Open your DAW and put Fringe **last on your master channel**. If it isn't in the list, let the DAW scan for plugins again.
 
-**Mac testers wanted:** if anything looks or acts odd, please [report it](../../issues/new/choose) with your Mac, macOS version and DAW.
+**Mac testers wanted:** please [tell me how it went](../../issues/new/choose), also when it just works. There is a short form for that.
 
 A one-page guide comes with it, and the first time you open Fringe it shows you around.
 

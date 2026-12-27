@@ -1,0 +1,36 @@
+name: It works here
+description: You tried Fringe and it runs fine. Mac testers especially!
+title: "Works on: "
+labels: [works here]
+body:
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options: [Mac (Apple Silicon), Mac (Intel), Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Your macOS version
+      description: Apple menu, About This Mac. Leave it empty on Windows.
+      placeholder: macOS 15.3
+  - type: input
+    id: daw
+    attributes:
+      label: Your DAW and its version
+      placeholder: Ableton Live 12.2
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Fringe version
+      description: At the bottom right of its window.
+      placeholder: v0.9.1
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Was installing easy? Do the graphs move smoothly? Anything that felt odd?
